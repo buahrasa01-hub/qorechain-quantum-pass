@@ -1,0 +1,10 @@
+# Quantum Pass — .gitignore (added by agent; scaffold ships WITHOUT one)
+node_modules/
+.env
+.env.*
+!/.env.example
+dist/
+artifacts/
+cache/
+*.log
+.DS_Store
